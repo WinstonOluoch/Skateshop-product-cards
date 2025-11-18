@@ -1,0 +1,39 @@
+@font-face {
+    font-family: NotoSans;
+    src: url(fonts/NotoSans-VariableFont_wdth\,wght.ttf);
+}
+body{
+    font-family: NotoSans;
+    text-align: center;
+    
+}
+
+#headerDescription{
+    
+    font-size: 35px;
+}
+#andyProfilePic{
+    padding-top: 20px;
+    width: 400px;
+    height: 400px;
+    border-radius: 100%;
+}
+
+#andyProfilePic:hover{
+    transform: scale(1.1);
+    transition: all 0.3s ease-in-out;
+}
+
+#andyflightDeckImage{
+    padding-top: 20px;
+}
+
+#andyflightDeckImage:hover{
+    transform: scale(1.1);
+    transition: all 0.3s ease-in-out;
+}
+
+#andyflightDeckImage, #andyProfilePic:not(:hover){
+    transition: all 0.3s ease-in-out;
+
+}
